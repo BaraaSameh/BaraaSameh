@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:131314,50:1e2229,100:202124&height=180&section=header&text=Baraa%20Sameh&fontSize=36&fontColor=e8eaed&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4285F4,25:EA4335,50:FBBC05,75:34A853,100:4285F4&height=4&section=header" width="100%" />
 </div>
 
 <div align="center">
